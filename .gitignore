@@ -1,0 +1,8 @@
+*.keystore
+keystore-credentials-PRIVATE.txt
+.env
+.env.*
+*.pem
+*.key
+build/
+tools/
